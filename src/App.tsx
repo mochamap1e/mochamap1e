@@ -162,7 +162,6 @@ export function App() {
                     <Badge img="trans.png"/>
                     <Badge img="genderfluid.png"/>
                     <Badge img="finsexual.png"/>
-                    <Badge img="femboy.png"/>
                     <iframe src="https://incr.easrng.net/badge?key=mochamap1e"/>
                     <Badge img="3ds.png"/>
                     <Badge img="css.png"/>
